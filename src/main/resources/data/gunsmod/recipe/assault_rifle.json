@@ -2,13 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "pattern": [
     "III",
-    "IGP",
+    "RGP",
     "P  "
   ],
   "key": {
     "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
     "G": "minecraft:gunpowder",
-    "P": "#minecraft:planks"
+    "P": "minecraft:oak_planks"
   },
   "result": {
     "id": "gunsmod:assault_rifle",
