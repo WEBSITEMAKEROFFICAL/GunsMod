@@ -1,13 +1,11 @@
 package com.qalaa.gunsmod.item;
 
 import com.qalaa.gunsmod.GunsMod;
-import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ToolMaterial;
 
@@ -41,20 +39,12 @@ public class ModItems {
             new Item.Properties().sword(ToolMaterial.DIAMOND, 4.0f, -1.8f));
 
     private static Item register(String name, Function<Item.Properties, Item> factory, Item.Properties properties) {
-        ResourceKey<Item> key = ResourceKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath(GunsMod.MOD_ID, name));
+        ResourceKey<Item> key = ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(GunsMod.MOD_ID, name));
         Item item = factory.apply(properties.setId(key));
         return Registry.register(BuiltInRegistries.ITEM, key, item);
     }
 
     public static void registerModItems() {
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.COMBAT).register(entries -> {
-            entries.accept(PISTOL);
-            entries.accept(ASSAULT_RIFLE);
-            entries.accept(SMG);
-            entries.accept(SHOTGUN);
-            entries.accept(SNIPER_RIFLE);
-            entries.accept(TACTICAL_KNIFE);
-            entries.accept(BULLET);
-        });
+        GunsMod.LOGGER.info("Registered all Qalaa Arsenal weapons!");
     }
 }
