@@ -75,7 +75,6 @@ public class GunItem extends Item {
         // Camera recoil kick & hand swing animation
         player.setXRot(Math.max(-90.0f, player.getXRot() - recoil));
         player.swing(hand, true);
-
         if (!level.isClientSide() && level instanceof ServerLevel serverLevel) {
             if (!player.getAbilities().instabuild) {
                 ammoStack.shrink(1);
