@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "gunsmod",
+  "version": "${version}",
+  "name": "Qalaa Arsenal - Guns Mod",
+  "description": "A complete tactical firearms & combat weapons mod for Minecraft 26.3 featuring Pistol, Assault Rifle, Shotgun, Sniper, SMG, Tactical Knife, and Ammo.",
+  "authors": [
+    "Mohammed Nour Qala'a"
+  ],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.qalaa.gunsmod.GunsMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

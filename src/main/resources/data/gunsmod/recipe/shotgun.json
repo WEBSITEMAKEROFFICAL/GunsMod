@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " II",
+    "PGI",
+    "P  "
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "P": "#minecraft:planks",
+    "G": "minecraft:gunpowder"
+  },
+  "result": {
+    "id": "gunsmod:shotgun",
+    "count": 1
+  }
+}

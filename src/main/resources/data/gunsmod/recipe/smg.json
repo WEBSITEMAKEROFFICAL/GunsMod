@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " II",
+    "CGI",
+    "   "
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "C": "minecraft:copper_ingot",
+    "G": "minecraft:gunpowder"
+  },
+  "result": {
+    "id": "gunsmod:smg",
+    "count": 1
+  }
+}

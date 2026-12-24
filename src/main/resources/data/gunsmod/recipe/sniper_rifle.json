@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GID",
+    "III",
+    "P  "
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "G": "minecraft:glass",
+    "D": "minecraft:diamond",
+    "P": "#minecraft:planks"
+  },
+  "result": {
+    "id": "gunsmod:sniper_rifle",
+    "count": 1
+  }
+}
